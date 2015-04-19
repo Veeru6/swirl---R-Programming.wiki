@@ -1,7 +1,12 @@
 # *apply family of functions, also known as loop functions
 # Each of the *apply functions will SPLIT up some data into smaller pieces
 # APPLY a function to each piece, then COMBINE the results
+# *apply family of functions: lapply() and sapply()
+# Both take a list as input, apply a function to each element of the list, then combine and return the result
+# lapply() always returns a list, sapply() attempts to simplify the result.
 # 'The Split-Apply-Combine Strategy for Data Analysis'
+
+# Dataset source : http://archive.ics.uci.edu/ml/datasets/Flags
 
 # head(flags) to preview the first six lines (i.e. the 'head') of the dataset
 head(flags)
